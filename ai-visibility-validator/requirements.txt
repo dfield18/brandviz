@@ -1,0 +1,14 @@
+# AI Brand Visibility Validator Dependencies
+
+# AI Provider SDKs
+openai>=1.12.0
+google-generativeai>=0.3.2
+
+# Data Processing
+pandas>=2.1.4
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Retry Logic
+tenacity>=8.2.3
