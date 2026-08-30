@@ -82,9 +82,29 @@ GEMINI_API_KEY=AIzaSy-your-actual-key-here
 
 ## How to Run
 
+### Demo Mode (No API Keys Required) 🎭
+
+Test the script without making real API calls:
+
+```bash
+python validate.py --demo
+```
+
+**Perfect for:**
+- Testing the script before getting API keys
+- Seeing how the analysis works
+- Understanding the output format
+- Running in Claude Code without credentials
+
+Demo mode uses realistic mock responses showing how Nike and competitors appear in AI recommendations.
+
+### Production Mode (Real API Calls)
+
 ```bash
 python validate.py
 ```
+
+Requires API keys in `.env` file. Makes real calls to OpenAI and Gemini.
 
 ### What Happens:
 
